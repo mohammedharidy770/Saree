@@ -1,0 +1,129 @@
+{
+  "app": {
+    "name": "سريع",
+    "arabicName": "Saree"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "history": "السجل",
+    "langSwitch": "English",
+    "install": "تثبيت",
+    "installIOS": "تثبيت"
+  },
+  "hero": {
+    "titleLead": "حمّل أي شيء.",
+    "titleAccent": "ببساطة.",
+    "subtitle": "سريع، خفيف، وبدون إعداد.",
+    "modeSingle": "رابط واحد",
+    "modeBatch": "متعدد / M3U",
+    "placeholder": "ألصق رابط الفيديو أو الملف...",
+    "batchPlaceholder": "رابط في كل سطر، أو اسحب ملف .txt / .m3u...",
+    "pasteBtn": "لصق",
+    "uploadTxt": ".txt / .m3u",
+    "analyzeBtn": "تحليل",
+    "analyzeAllBtn": "تحليل الكل",
+    "analyzing": "جاري الفحص...",
+    "clearBtn": "مسح",
+    "clipboardError": "ألصق يدوياً بـ Ctrl+V.",
+    "invalidUrl": "أدخل رابط http/https صالح.",
+    "batchValid": "{{count}} صالح",
+    "batchDuplicate": "{{count}} مكرر",
+    "batchInvalid": "{{count}} خطأ",
+    "supportedHint": "SoundCloud · YouTube · TikTok · MP3 · MP4 · M3U",
+    "dropOverlayTitle": "أفلت الرابط أو الملف",
+    "dropOverlaySub": "سيتم التحليل فوراً"
+  },
+  "features": {
+    "playerTitle": "مشغّل ولقطات",
+    "playerDesc": "تشغيل مباشر وحفظ صور PNG/JPG.",
+    "batchTitle": "قوائم ومتعدد",
+    "batchDesc": "حمّل قوائم وروابط متعددة معاً.",
+    "privateTitle": "بدون إعداد",
+    "privateDesc": "بدون حسابات وسجلّك محلي."
+  },
+  "preview": {
+    "heading": "المعاينة",
+    "batchHeading": "النتائج",
+    "queueAllReady": "تحميل الكل",
+    "clearResults": "مسح",
+    "duration": "المدة",
+    "resolution": "الدقة",
+    "size": "الحجم",
+    "sizeUnknown": "غير معروف",
+    "format": "الصيغة",
+    "quality": "الجودة",
+    "fileNameLabel": "اسم الملف",
+    "original": "الأصلية",
+    "downloadBtn": "تحميل",
+    "openDirectBtn": "حفظ مباشر",
+    "readyBadge": "جاهز",
+    "playPreview": "تشغيل",
+    "hidePreview": "إخفاء",
+    "capturePng": "PNG",
+    "captureJpg": "JPG",
+    "snapshotSaved": "تم حفظ اللقطة.",
+    "snapshotBlocked": "المصدر يمنع اللقطة (CORS).",
+    "errorTitle": "تعذّر تحليل الرابط",
+    "backendNeededTitle": "يحتاج سيرفر خارجي",
+    "backendNeededDefault": "الاستضافة الثابتة تدعم الروابط المباشرة وقوائم .m3u/.txt فقط.",
+    "corsNotice": "التقدم غير متاح (CORS) — تم الفتح عبر المتصفح.",
+    "tryDifferent": "جرّب رابط مباشر (.mp4 / .webm / .mp3 / .m3u)."
+  },
+  "queue": {
+    "heading": "التحميلات",
+    "clearDone": "مسح",
+    "focusOn": "تركيز",
+    "focusOff": "خروج",
+    "soundOn": "الصوت يعمل",
+    "soundOff": "مكتوم",
+    "notifyBtn": "تنبيهات",
+    "notifyActive": "مفعّلة",
+    "cancel": "إلغاء",
+    "retry": "إعادة",
+    "remove": "حذف",
+    "status": {
+      "downloading": "جاري التحميل",
+      "direct": "تحميل مباشر",
+      "completed": "تم",
+      "failed": "فشل",
+      "cancelled": "ملغى"
+    },
+    "directNote": "فُتح في المتصفح",
+    "notifCompleteTitle": "سريع — تم التحميل",
+    "notifFailedTitle": "سريع — فشل التحميل"
+  },
+  "stats": {
+    "savedFiles": "ملفات",
+    "totalVolume": "الحجم",
+    "topFormat": "الأكثر"
+  },
+  "history": {
+    "heading": "السجل",
+    "subtitle": "محفوظ محلياً في متصفحك.",
+    "searchPlaceholder": "بحث...",
+    "filterAll": "الكل",
+    "filterCompleted": "مكتمل",
+    "filterDirect": "مباشر",
+    "filterFailed": "فشل",
+    "exportJson": "JSON",
+    "exportCsv": "CSV",
+    "clearAll": "مسح",
+    "confirmClear": "مسح الكل؟",
+    "confirm": "نعم",
+    "cancel": "لا",
+    "emptyTitle": "السجل فارغ",
+    "emptyDesc": "ستظهر تحميلاتك هنا تلقائياً.",
+    "goHome": "الرئيسية",
+    "openUrl": "فتح",
+    "remove": "حذف"
+  },
+  "ios": {
+    "title": "تثبيت سريع",
+    "step1": "1. اضغط مشاركة في Safari.",
+    "step2": "2. اختر إضافة للشاشة الرئيسية.",
+    "close": "إغلاق"
+  },
+  "footer": {
+    "note": "سريع · بسيط وسريع"
+  }
+}

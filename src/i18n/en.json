@@ -1,0 +1,129 @@
+{
+  "app": {
+    "name": "Saree",
+    "arabicName": "سريع"
+  },
+  "nav": {
+    "home": "Home",
+    "history": "History",
+    "langSwitch": "العربية",
+    "install": "Install",
+    "installIOS": "Install"
+  },
+  "hero": {
+    "titleLead": "Download Anything.",
+    "titleAccent": "Simply.",
+    "subtitle": "Fast, clean, zero setup.",
+    "modeSingle": "Single",
+    "modeBatch": "Batch / M3U",
+    "placeholder": "Paste media URL...",
+    "batchPlaceholder": "One URL per line, or drop a .txt / .m3u file...",
+    "pasteBtn": "Paste",
+    "uploadTxt": ".txt / .m3u",
+    "analyzeBtn": "Analyze",
+    "analyzeAllBtn": "Analyze All",
+    "analyzing": "Checking...",
+    "clearBtn": "Clear",
+    "clipboardError": "Paste manually (Ctrl+V).",
+    "invalidUrl": "Enter a valid http/https URL.",
+    "batchValid": "{{count}} valid",
+    "batchDuplicate": "{{count}} duplicate",
+    "batchInvalid": "{{count}} invalid",
+    "supportedHint": "SoundCloud · YouTube · TikTok · MP3 · MP4 · M3U",
+    "dropOverlayTitle": "Drop link or file",
+    "dropOverlaySub": "Release to analyze"
+  },
+  "features": {
+    "playerTitle": "Preview & Snapshot",
+    "playerDesc": "Play direct files & capture PNG/JPG.",
+    "batchTitle": "Batch & Playlists",
+    "batchDesc": "Queue playlists & multiple links.",
+    "privateTitle": "Zero Setup",
+    "privateDesc": "No accounts. History stays local."
+  },
+  "preview": {
+    "heading": "Preview",
+    "batchHeading": "Results",
+    "queueAllReady": "Download All",
+    "clearResults": "Clear",
+    "duration": "Duration",
+    "resolution": "Resolution",
+    "size": "Size",
+    "sizeUnknown": "Unknown",
+    "format": "Format",
+    "quality": "Quality",
+    "fileNameLabel": "File name",
+    "original": "Original",
+    "downloadBtn": "Download",
+    "openDirectBtn": "Save Direct",
+    "readyBadge": "Ready",
+    "playPreview": "Play",
+    "hidePreview": "Hide",
+    "capturePng": "PNG",
+    "captureJpg": "JPG",
+    "snapshotSaved": "Snapshot saved.",
+    "snapshotBlocked": "CORS blocked snapshot.",
+    "errorTitle": "Couldn't load media",
+    "backendNeededTitle": "Needs a backend server",
+    "backendNeededDefault": "Static hosting only supports direct media links and .m3u/.txt lists.",
+    "corsNotice": "Progress unavailable (CORS) — opening direct browser download.",
+    "tryDifferent": "Use a direct .mp4, .webm, .mp3, or .m3u link."
+  },
+  "queue": {
+    "heading": "Queue",
+    "clearDone": "Clear",
+    "focusOn": "Focus",
+    "focusOff": "Exit",
+    "soundOn": "Sound On",
+    "soundOff": "Sound Off",
+    "notifyBtn": "Alerts",
+    "notifyActive": "Alerts On",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "remove": "Remove",
+    "status": {
+      "downloading": "Downloading",
+      "direct": "Direct download",
+      "completed": "Done",
+      "failed": "Failed",
+      "cancelled": "Cancelled"
+    },
+    "directNote": "Opened in browser",
+    "notifCompleteTitle": "Saree — Done",
+    "notifFailedTitle": "Saree — Failed"
+  },
+  "stats": {
+    "savedFiles": "Files",
+    "totalVolume": "Size",
+    "topFormat": "Top"
+  },
+  "history": {
+    "heading": "History",
+    "subtitle": "Saved locally in your browser.",
+    "searchPlaceholder": "Search...",
+    "filterAll": "All",
+    "filterCompleted": "Done",
+    "filterDirect": "Direct",
+    "filterFailed": "Failed",
+    "exportJson": "JSON",
+    "exportCsv": "CSV",
+    "clearAll": "Clear",
+    "confirmClear": "Clear all?",
+    "confirm": "Yes",
+    "cancel": "No",
+    "emptyTitle": "No history yet",
+    "emptyDesc": "Downloads appear here automatically.",
+    "goHome": "Home",
+    "openUrl": "Open",
+    "remove": "Delete"
+  },
+  "ios": {
+    "title": "Install Saree",
+    "step1": "1. Tap Share in Safari.",
+    "step2": "2. Tap Add to Home Screen.",
+    "close": "Close"
+  },
+  "footer": {
+    "note": "Saree · Fast & Simple"
+  }
+}

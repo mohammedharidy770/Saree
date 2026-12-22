@@ -1,0 +1,6 @@
+{
+  "name": "Saree (سريع)",
+  "description": "Private, responsive media downloader and download manager for authorized media sources with real-time queue progress, Arabic/English RTL/LTR support, and PWA installability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

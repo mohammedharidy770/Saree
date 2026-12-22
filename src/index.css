@@ -1,0 +1,375 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-saree-bg: #07130F;
+  --color-saree-surface: #0D1F17;
+  --color-saree-card: #122A20;
+  --color-saree-green: #22C55E;
+  --color-saree-light: #86EFAC;
+  --color-saree-text: #F0FDF4;
+  --color-saree-muted: #94A3A8;
+}
+
+@layer base {
+  html {
+    font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+    background-color: #07130F;
+    color: #F0FDF4;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #07130F;
+    color: #F0FDF4;
+    min-height: 100vh;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #22C55E;
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #07130F;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1d3f31;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #22c55e88;
+  }
+}
+
+/* ---------- Pure GPU Transform/Opacity Animations (Zero Heavy Blur Filters) ---------- */
+
+@keyframes sareeFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes sareeCubeSpin {
+  0% {
+    transform: rotateX(-20deg) rotateY(0deg) rotateZ(4deg);
+  }
+  100% {
+    transform: rotateX(-20deg) rotateY(360deg) rotateZ(4deg);
+  }
+}
+
+@keyframes sareeDiamondSpin {
+  0% {
+    transform: rotateX(18deg) rotateY(360deg) rotateZ(45deg);
+  }
+  100% {
+    transform: rotateX(18deg) rotateY(0deg) rotateZ(45deg);
+  }
+}
+
+@keyframes sareeRingA {
+  0% {
+    transform: rotateX(68deg) rotateY(16deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(68deg) rotateY(16deg) rotateZ(360deg);
+  }
+}
+
+@keyframes sareeRingB {
+  0% {
+    transform: rotateX(68deg) rotateY(-28deg) rotateZ(360deg);
+  }
+  100% {
+    transform: rotateX(68deg) rotateY(-28deg) rotateZ(0deg);
+  }
+}
+
+@keyframes sareeFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -16px, 0);
+  }
+}
+
+@keyframes sareeRiseParticle {
+  0% {
+    transform: translate3d(0, 24px, 0) scale(0.7);
+    opacity: 0;
+  }
+  20%, 80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(0, -160px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes sareeSheen {
+  0% {
+    transform: translateX(-140%);
+  }
+  100% {
+    transform: translateX(260%);
+  }
+}
+
+@keyframes sareeGradientShift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes sareeAuraShift {
+  0%, 100% {
+    transform: translate3d(-50%, 0, 0) scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translate3d(-46%, 18px, 0) scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes sareeBorderPulse {
+  0%, 100% {
+    border-color: rgba(34, 197, 94, 0.22);
+  }
+  50% {
+    border-color: rgba(134, 239, 172, 0.48);
+  }
+}
+
+/* Entrance choreography */
+.saree-enter {
+  animation: sareeFadeUp 460ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.saree-enter-d1 {
+  animation: sareeFadeUp 480ms cubic-bezier(0.16, 1, 0.3, 1) 80ms both;
+}
+
+.saree-enter-d2 {
+  animation: sareeFadeUp 500ms cubic-bezier(0.16, 1, 0.3, 1) 160ms both;
+}
+
+.saree-enter-d3 {
+  animation: sareeFadeUp 520ms cubic-bezier(0.16, 1, 0.3, 1) 240ms both;
+}
+
+/* Lightweight radial gradient aura (NO CSS blur filter!) */
+.saree-aura-top {
+  background: radial-gradient(
+    ellipse 58% 55% at 50% 0%,
+    rgba(34, 197, 94, 0.22) 0%,
+    rgba(16, 185, 129, 0.08) 48%,
+    transparent 76%
+  );
+  animation: sareeAuraShift 14s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.saree-aura-bottom {
+  background: radial-gradient(
+    ellipse 50% 50% at 85% 100%,
+    rgba(134, 239, 172, 0.12) 0%,
+    rgba(21, 128, 61, 0.08) 46%,
+    transparent 74%
+  );
+}
+
+.saree-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(34, 197, 94, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 197, 94, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 75% 58% at 50% 24%, #000 22%, transparent 96%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 58% at 50% 24%, #000 22%, transparent 96%);
+}
+
+/* Crisp 3D Scene Utilities */
+.saree-3d-scene {
+  perspective: 720px;
+}
+
+.saree-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.saree-cube-spin {
+  animation: sareeCubeSpin 14s linear infinite;
+  will-change: transform;
+}
+
+.saree-diamond-spin {
+  animation: sareeDiamondSpin 11s linear infinite;
+  will-change: transform;
+}
+
+.saree-ring-a {
+  animation: sareeRingA 9s linear infinite;
+  will-change: transform;
+}
+
+.saree-ring-b {
+  animation: sareeRingB 13s linear infinite;
+  will-change: transform;
+}
+
+.saree-float {
+  animation: sareeFloat 6.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.saree-float-slow {
+  animation: sareeFloat 9s ease-in-out 1.2s infinite;
+  will-change: transform;
+}
+
+.saree-particle {
+  animation: sareeRiseParticle var(--dur, 9s) linear var(--delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+/* Lightweight frosted card surface (no heavy blur-xl repaint cost) */
+.saree-glass {
+  background: linear-gradient(
+    160deg,
+    rgba(18, 42, 32, 0.92) 0%,
+    rgba(13, 31, 23, 0.90) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(134, 239, 172, 0.14),
+    0 18px 40px -24px rgba(0, 0, 0, 0.72);
+}
+
+.saree-card-3d {
+  transform: perspective(900px) rotateX(0deg) rotateY(0deg) translate3d(0, 0, 0);
+  transition:
+    transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    border-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.saree-card-3d:hover {
+  transform: perspective(900px) rotateX(2.5deg) translate3d(0, -5px, 0);
+  border-color: rgba(34, 197, 94, 0.5);
+  box-shadow:
+    inset 0 1px 0 rgba(134, 239, 172, 0.25),
+    0 22px 44px -20px rgba(34, 197, 94, 0.25);
+}
+
+.saree-text-gradient {
+  background: linear-gradient(110deg, #F0FDF4 0%, #86EFAC 45%, #22C55E 85%, #86EFAC 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: sareeGradientShift 6s ease-in-out infinite;
+}
+
+.saree-glow-btn {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 200ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    background-color 180ms ease,
+    box-shadow 200ms ease;
+  box-shadow: 0 10px 26px -10px rgba(34, 197, 94, 0.55);
+}
+
+.saree-glow-btn:hover:not(:disabled) {
+  transform: translate3d(0, -1px, 0) scale(1.02);
+  box-shadow: 0 14px 32px -8px rgba(134, 239, 172, 0.62);
+}
+
+.saree-glow-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.saree-glow-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(240, 253, 244, 0.45),
+    transparent
+  );
+  transform: translateX(-160%);
+  pointer-events: none;
+}
+
+.saree-glow-btn:hover:not(:disabled)::after {
+  animation: sareeSheen 750ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.saree-active-border {
+  animation: sareeBorderPulse 2.4s ease-in-out infinite;
+}
+
+.saree-progress-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 42%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(240, 253, 244, 0.5),
+    transparent
+  );
+  animation: sareeSheen 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .saree-aura-top,
+  .saree-cube-spin,
+  .saree-diamond-spin,
+  .saree-ring-a,
+  .saree-ring-b,
+  .saree-float,
+  .saree-float-slow,
+  .saree-particle,
+  .saree-text-gradient,
+  .saree-active-border,
+  .saree-progress-sheen::after,
+  .saree-enter,
+  .saree-enter-d1,
+  .saree-enter-d2,
+  .saree-enter-d3 {
+    animation: none !important;
+  }
+
+  .saree-card-3d,
+  .saree-glow-btn {
+    transition: none !important;
+  }
+}

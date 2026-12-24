@@ -6,6 +6,14 @@ const IMAGE_EXTS = new Set(['jpg', 'jpeg', 'png', 'webp', 'gif', 'avif']);
 const FILE_EXTS = new Set(['pdf', 'zip', 'tar', 'gz', '7z', 'doc', 'docx', 'csv', 'json']);
 const PLAYLIST_EXTS = new Set(['m3u', 'm3u8']);
 
+// GitHub Pages is static hosting: it cannot serve the Express /api/* routes.
+// Skip backend requests there and use the browser-only analyzer instead.
+function isStaticGitHubPages(): boolean {
+  if (typeof window === 'undefined') return false;
+  const host = window.location.hostname.toLowerCase();
+  return host === 'github.io' || host.endsWith('.github.io');
+}
+
 const BACKEND_ONLY_HOSTS = [
   'youtube.com',
   'youtu.be',
@@ -274,7 +282,7 @@ export async function analyzeMediaOrPlaylistUrl(
   const { ext } = extractFileInfo(urlObj);
 
   // Try the real backend extractor first (supports SoundCloud, YouTube, TikTok, playlists, and CORS-blocked direct files)
-  if (!PLAYLIST_EXTS.has(ext)) {
+  if (!PLAYLIST_EXTS.has(ext) && !isStaticGitHubPages()) {
     try {
       const apiRes = await fetch('./api/analyze', {
         method: 'POST',
